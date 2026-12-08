@@ -71,6 +71,12 @@ into practical implementations.
 A collection of programs and exercises documenting
 my journey through the Rust programming language.
 
+### C++ Programming
+
+[![C++](https://img.shields.io/badge/C++-My_Cpp_Codes-c4a7e7?style=for-the-badge&logo=cplusplus&logoColor=e0def4&labelColor=272939)](https://github.com/01skywalker/My-Cpp-Codes)
+
+A collection of C++ programs covering programming fundamentals,
+object-oriented programming, data structures and problem-solving.
 <!-- Statistics -->
 
 ## GitHub Activity
