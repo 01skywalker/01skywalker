@@ -3,15 +3,13 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:272939,50:393552,100:c4a7e7&height=200&section=header&text=Hey,%20I'm%20Yash&fontSize=48&fontColor=e0def4&fontAlignY=38&desc=Computer%20Science%20%7C%20Systems%20Programming%20%7C%20AI%2FML&descSize=16&descAlignY=60"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:191724,50:26233a,100:524f67&height=200&section=header&text=Hey,%20I'm%20Yash&fontSize=48&fontColor=e0def4&fontAlignY=38&desc=Computer%20Science%20%7C%20Systems%20Programming%20%7C%20AI%2FML&descSize=16&descAlignY=60"/>
 
-<p>
-  <i>Learning. Experimenting. Building.</i>
-</p>
+<i>Learning. Experimenting. Building.</i>
 
 </div>
 
-<!-- About -->
+<!-- About Me -->
 
 ## About Me
 
@@ -35,21 +33,15 @@ into practical implementations.
 
 **Programming Languages**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,rust,python&theme=dark" />
-</p>
+<img src="https://skillicons.dev/icons?i=c,cpp,rust,python&theme=dark" alt="Programming Languages"/>
 
 **Development Tools**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,arch&theme=dark" />
-</p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,arch&theme=dark" alt="Development Tools"/>
 
 **Exploring**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=arduino,cmake,bash&theme=dark" />
-</p>
+<img src="https://skillicons.dev/icons?i=arduino,cmake,bash&theme=dark" alt="Exploring Technologies"/>
 
 <!-- Current Focus -->
 
@@ -66,34 +58,34 @@ into practical implementations.
 
 ## Projects & Learning
 
-[![Rust Learning Projects](https://img.shields.io/badge/Rust-Learning_Projects-c4a7e7?style=for-the-badge&logo=rust&logoColor=e0def4&labelColor=272939)](https://github.com/01skywalker/rust_learning_projects)
-
-A collection of programs and exercises documenting
-my journey through the Rust programming language.
-
 ### C++ Programming
 
-[![C++](https://img.shields.io/badge/C++-My_Cpp_Codes-c4a7e7?style=for-the-badge&logo=cplusplus&logoColor=e0def4&labelColor=272939)](https://github.com/01skywalker/My-Cpp-Codes)
+[![C++](https://img.shields.io/badge/C%2B%2B-My_CPP_Codes-9ccfd8?style=for-the-badge&logo=cplusplus&logoColor=9ccfd8&labelColor=26233a)](https://github.com/01skywalker/My-Cpp-Codes)
 
 A collection of C++ programs covering programming fundamentals,
 object-oriented programming, data structures and problem-solving.
-<!-- Statistics -->
+
+### Rust Programming
+
+[![Rust](https://img.shields.io/badge/Rust-Learning_Projects-ebbcba?style=for-the-badge&logo=rust&logoColor=ebbcba&labelColor=26233a)](https://github.com/01skywalker/rust_learning_projects)
+
+A collection of programs and exercises documenting
+my journey through Rust and systems programming.
+
+<!-- GitHub Activity -->
 
 ## GitHub Activity
 
-<div align="center">
+<p align="center">
+  <img width="700" alt="Contribution History" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=01skywalker&theme=rose_pine"/>
+</p>
 
-<img width="49%" alt="GitHub Statistics"
-src="https://github-stats-extended.vercel.app/api?username=01skywalker&show_icons=true&hide_border=true&bg_color=272939&title_color=c4a7e7&text_color=e0def4&icon_color=ebbcba"/>
+<p align="center">
+  <img width="348" alt="GitHub Statistics" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=01skywalker&theme=rose_pine"/>
+  <img width="348" alt="Programming Languages" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=01skywalker&theme=rose_pine"/>
+</p>
 
-<img width="49%" alt="Most Used Languages"
-src="https://github-stats-extended.vercel.app/api/top-langs/?username=01skywalker&layout=compact&hide_border=true&bg_color=272939&title_color=c4a7e7&text_color=e0def4"/>
-
-<img width="98%" alt="Contribution History"
-src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=01skywalker&theme=rose_pine"/>
-
-</div>
-
+<br/>
 
 <!-- Footer -->
 
@@ -101,6 +93,12 @@ src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?u
 
 <i>Curiosity drives development.</i>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:272939,50:393552,100:c4a7e7&height=100&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:191724,50:26233a,100:524f67&height=120&section=footer"/>
+
+</div>
+
+
+
+
 
 </div>
